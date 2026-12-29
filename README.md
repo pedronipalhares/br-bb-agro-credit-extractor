@@ -56,15 +56,6 @@ Look under `datasets/`. The runner checks for populated files and reports how ma
 | `BR_BB_AGRO_DELINQUENCY.csv` | `DATE`, `NaoProrrog_Baixa_para_Prejuizo`, `NaoProrrog_Carteira`, `NaoProrrog_Op_Vencidas_90d`, `NaoProrrog_Op_Vencidas_90d_Pct`, `NaoProrrog_Provisao`, `NaoProrrog_Provisao_Carteira_Pct`, `Prorrog_Baixa_para_Prejuizo`, `Prorrog_Carteira`, `Prorrog_Op_Vencidas_90d`, `Prorrog_Op_Vencidas_90d_Pct`, `Prorrog_Provisao`, `Prorrog_Provisao_Carteira_Pct`, `Total_Baixa_para_Prejuizo` and 5 more |
 | `BR_BB_AGRO_EQUAL_RESOURCES.csv` | `DATE`, `Carteira_de_Credito`, `Cedula_de_Produto_Rural_e_Garantias`, `Certificados_de_Direitos_Creditorios_do_Agronegocio`, `Equalizaveis_Comercializacao`, `Equalizaveis_Custeio`, `Equalizaveis_Demais`, `Equalizaveis_Investimento`, `Recursos_Equalizaveis`, `Recursos_Nao_Equalizaveis` |
 | `BR_BB_AGRO_EQUAL_REVENUE.csv` | `DATE`, `Fator_de_Ponderacao`, `Receitas_de_Equalizacao` |
-| `INFO -   BR_BB_AGRO_BY_DESTINATION.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_BB_AGRO_BY_ITEM.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_BB_AGRO_BY_LINE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_BB_AGRO_BY_SIZE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_BB_AGRO_BY_SOURCE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_BB_AGRO_COVERAGE.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_BB_AGRO_DELINQUENCY.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_BB_AGRO_EQUAL_RESOURCES.csv` | Source-dependent fields. Inspect the output header. |
-| `INFO -   BR_BB_AGRO_EQUAL_REVENUE.csv` | Source-dependent fields. Inspect the output header. |
 
 ## Inspect a result
 
