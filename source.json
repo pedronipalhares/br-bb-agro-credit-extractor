@@ -1,0 +1,39 @@
+{
+  "name": "Brazil · BB agro credit",
+  "hosts": [
+    "ri.bb.com.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_bb_agro_credit",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_BB_AGRO_BY_DESTINATION.csv",
+          "BR_BB_AGRO_BY_ITEM.csv",
+          "BR_BB_AGRO_BY_LINE.csv",
+          "BR_BB_AGRO_BY_SIZE.csv",
+          "BR_BB_AGRO_BY_SOURCE.csv",
+          "BR_BB_AGRO_COVERAGE.csv",
+          "BR_BB_AGRO_DELINQUENCY.csv",
+          "BR_BB_AGRO_EQUAL_RESOURCES.csv",
+          "BR_BB_AGRO_EQUAL_REVENUE.csv",
+          "INFO -   BR_BB_AGRO_BY_DESTINATION.csv",
+          "INFO -   BR_BB_AGRO_BY_ITEM.csv",
+          "INFO -   BR_BB_AGRO_BY_LINE.csv",
+          "INFO -   BR_BB_AGRO_BY_SIZE.csv",
+          "INFO -   BR_BB_AGRO_BY_SOURCE.csv",
+          "INFO -   BR_BB_AGRO_COVERAGE.csv",
+          "INFO -   BR_BB_AGRO_DELINQUENCY.csv",
+          "INFO -   BR_BB_AGRO_EQUAL_RESOURCES.csv",
+          "INFO -   BR_BB_AGRO_EQUAL_REVENUE.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
